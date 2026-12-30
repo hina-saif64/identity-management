@@ -1,6 +1,6 @@
 # Hyperion AI Agent Assistant + Dashboard
 
-This is the consolidated module package for the Hyperion AI assistant API and its dashboard UI/API. It replaces the two earlier separate upload packages; use this package as the single consolidated upload if you want one folder containing the complete assistant/dashboard layer.
+This is the consolidated module package for the Hyperion AI assistant API and its dashboard UI/API. 
 
 ## Files
 - `agent.service.js` — Gemini-backed conversational assistant service.
@@ -78,8 +78,7 @@ import HyperionAgentDashboard from './components/HyperionAgentDashboard';
 ```
 
 ## Scope and safety
-- The assistant explains user-provided context; it does not independently query identity systems.
-- The dashboard displays data returned by the host provider; it does not itself run the TypeScript detectors.
-- No identity, permission, policy, or remediation changes are executed.
+- The assistant explains user-provided context.
+- The dashboard displays data returned by the host provider.
 - Validate authentication, tenant scoping, and authorization in the provider before returning data.
-- Risk scores are prioritisation heuristics, not probabilities of compromise.
+
